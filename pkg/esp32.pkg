@@ -1,0 +1,7 @@
+# esp32 0.5: made by tools/mkpkg.py from tools/packages/esp32.package
+name    = esp32
+version = 0.5
+desc    = MINICOM 6 ESP32 firmware: Bluetooth shell + keyboards, Wi-Fi, fast link (installed by update)
+api     = 1
+boards  = h723
+file    = 01_esp32.bin           /bin/esp32.bin                   4b1fa507 1677664
