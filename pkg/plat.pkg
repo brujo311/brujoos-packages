@@ -1,0 +1,15 @@
+# plat 1.0.0: made by tools/mkpkg.py from sdk/programs/plat/package
+name    = plat
+version = 1.0.0
+desc    = platform game engine, with the demo game (run plat)
+api     = 10
+boards  = any
+ram     = 7652
+dir     = /games/demo
+file    = 01_plat.bin            /bin/plat.bin                    17f68a1b 12280
+config  = 02_game.cnf            /games/demo/game.cnf             eb470680 716
+file    = 03_tiles.dat           /games/demo/tiles.dat            7ed0c0de 2655
+file    = 04_sprites.dat         /games/demo/sprites.dat          97c1d993 2195
+file    = 05_title.dat           /games/demo/title.dat            b3dd15d2 277
+file    = 06_level1.dat          /games/demo/level1.dat           87bb2031 1402
+file    = 07_level2.dat          /games/demo/level2.dat           ff6eca98 1848

@@ -1,0 +1,3 @@
+# BrujoOS packages: name  version  crc32 of pkg/<name>.pkg   (made by tools/mkpkg.py)
+code             1.0.0      26f4cf57
+plat             1.0.0      21d53164
