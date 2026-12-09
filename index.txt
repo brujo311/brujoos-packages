@@ -9,4 +9,5 @@ edit             1.0.0      e5ffc85a
 esp32            0.5        30fde508
 filedlg          1.0.0      1c200f7c
 gedit            1.0.0      80a462e3
+hello            1.0.0      1ba37217
 plat             1.0.0      21d53164

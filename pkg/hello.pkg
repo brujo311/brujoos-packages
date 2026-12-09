@@ -1,0 +1,10 @@
+# hello 1.0.0: made by tools/mkpkg.py from sdk/programs/hello/package
+name    = hello
+version = 1.0.0
+desc    = the smallest MINICOM program, and a template (run hello [name])
+api     = 1
+boards  = any
+ram     = 420
+file    = 01_hello.bin           /bin/hello.bin                   ac57893b 480
+file    = 02_hello.lnk           /links/hello.lnk                 52edd9d2 108
+file    = 03_hello.bmp           /links/hello.bmp                 cbca9bf9 6966
