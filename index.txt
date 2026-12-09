@@ -17,6 +17,7 @@ nrf              1.0.0      91ec36fc
 pacman           1.0.0      0b8a03ee
 paint            1.0.0      535ab7df
 plat             1.0.0      21d53164
+plat3d           1.0.0      953c73d3
 shot             1.0.0      9c8767ad
 utils            1.0.0      4f280c23
 wui              1.0.0      41ab603b
