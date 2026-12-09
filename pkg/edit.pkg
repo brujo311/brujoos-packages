@@ -1,0 +1,9 @@
+# edit 1.0.0: made by tools/mkpkg.py from sdk/programs/edit/package
+name    = edit
+version = 1.0.0
+desc    = the text editor, standalone (run edit <file>; also in utils)
+api     = 13
+boards  = any
+ram     = 152
+file    = 01_edit.bin            /bin/edit.bin                    01b0a027 4440
+file    = 02_edit.man            /man/edit.man                    2c74373e 425
