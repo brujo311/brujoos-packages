@@ -1,0 +1,11 @@
+# gedit 1.0.0: made by tools/mkpkg.py from sdk/programs/gedit/package
+name    = gedit
+version = 1.0.0
+desc    = game editor for plat: tiles, sprites, levels, title (run gedit)
+api     = 13
+boards  = any
+ram     = 7852
+depends = plat
+file    = 01_gedit.bin           /bin/gedit.bin                   421e0eec 50692
+file    = 02_gedit.lnk           /links/gedit.lnk                 d45e13a7 88
+file    = 03_gedit.bmp           /links/gedit.bmp                 58e4cef9 6966
