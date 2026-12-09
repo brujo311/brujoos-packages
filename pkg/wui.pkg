@@ -1,0 +1,25 @@
+# wui 1.0.0: made by tools/mkpkg.py from sdk/programs/wui/package
+name    = wui
+version = 1.0.0
+desc    = the MINICOM GUI: launcher, forms, form editor, Utilities shortcuts (run wui)
+api     = 13
+boards  = any
+ram     = 7324
+dir     = /icons
+dir     = /forms
+dir     = /links
+file    = 01_wui.bin             /bin/wui.bin                     e40b4906 53488
+file    = 02_wui.man             /man/wui.man                     d9a8b0f1 1554
+file    = 03_console.bmp         /icons/console.bmp               16ddd02f 1782
+file    = 04_editor.bmp          /icons/editor.bmp                3706d2af 1782
+file    = 05_form.bmp            /icons/form.bmp                  9007c739 6966
+file    = 06_forms.bmp           /icons/forms.bmp                 b0d28074 1782
+file    = 07_program.bmp         /icons/program.bmp               101436f5 6966
+file    = 08_settings.bmp        /icons/settings.bmp              655434b0 1782
+file    = 09_utils.bmp           /icons/utils.bmp                 51594266 1782
+file    = 10_valve_off.bmp       /icons/valve_off.bmp             de4b8075 2934
+file    = 11_valve_on.bmp        /icons/valve_on.bmp              d501a18f 2934
+config  = 12_demo.frm            /forms/demo.frm                  c1d90fe8 2553
+file    = 13_demo.bmp            /forms/demo.bmp                  7c322ffc 6966
+config  = 14_air.frm             /forms/air.frm                   5c69c24a 1459
+file    = 15_air.bmp             /forms/air.bmp                   1ed31d58 6966
