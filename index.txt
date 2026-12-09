@@ -12,4 +12,5 @@ gedit            1.0.0      80a462e3
 hello            1.0.0      1ba37217
 lcdbench         1.0.0      35fe868e
 mems19           1.0.0      424c7d60
+nc               1.0.0      9b517b21
 plat             1.0.0      21d53164

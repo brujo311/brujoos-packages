@@ -1,0 +1,9 @@
+# nc 1.0.0: made by tools/mkpkg.py from sdk/programs/nc/package
+name    = nc
+version = 1.0.0
+desc    = two-panel file manager, Norton Commander style (run nc; also in utils)
+api     = 7
+boards  = any
+ram     = 352
+file    = 01_nc.bin              /bin/nc.bin                      89bfaff0 8856
+file    = 02_nc.man              /man/nc.man                      5d8807be 428
