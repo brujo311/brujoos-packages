@@ -1,0 +1,10 @@
+# bitmap 1.0.0: made by tools/mkpkg.py from sdk/programs/bitmap/package
+name    = bitmap
+version = 1.0.0
+desc    = show a .bmp picture (run bitmap <file.bmp>)
+api     = 4
+boards  = any
+ram     = 3384
+dir     = /bitmap
+file    = 01_bitmap.bin          /bin/bitmap.bin                  3c5ad335 3516
+file    = 02_bitmap.man          /man/bitmap.man                  9480d91f 254
