@@ -13,4 +13,5 @@ hello            1.0.0      1ba37217
 lcdbench         1.0.0      35fe868e
 mems19           1.0.0      424c7d60
 nc               1.0.0      9b517b21
+nrf              1.0.0      91ec36fc
 plat             1.0.0      21d53164
