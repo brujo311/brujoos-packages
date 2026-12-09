@@ -1,0 +1,8 @@
+# lcdbench 1.0.0: made by tools/mkpkg.py from sdk/programs/lcdbench/package
+name    = lcdbench
+version = 1.0.0
+desc    = LCD / input / CPU timings (run lcdbench; also in utils)
+api     = 6
+boards  = any
+ram     = 4788
+file    = 01_lcdbench.bin        /bin/lcdbench.bin                4e79a524 1360
