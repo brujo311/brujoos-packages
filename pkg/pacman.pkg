@@ -1,0 +1,11 @@
+# pacman 1.0.0: made by tools/mkpkg.py from sdk/programs/pacman/package
+name    = pacman
+version = 1.0.0
+desc    = maze game (run pacman)
+api     = 1
+boards  = any
+ram     = 632
+file    = 01_pacman.bin          /bin/pacman.bin                  4070487f 4548
+file    = 02_pacman.man          /man/pacman.man                  d7bb0496 157
+file    = 03_pacman.lnk          /links/pacman.lnk                c70234f4 84
+file    = 04_pacman.bmp          /links/pacman.bmp                b4217457 6966
