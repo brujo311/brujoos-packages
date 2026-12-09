@@ -1,0 +1,11 @@
+# claude 1.0.0: made by tools/mkpkg.py from sdk/programs/claude/package
+name    = claude
+version = 1.0.0
+desc    = talk to Claude from MINICOM, with tools/claude_bridge.py on the PC (run claude)
+api     = 8
+boards  = any
+ram     = 4032
+file    = 01_claude.bin          /bin/claude.bin                  f69ffc31 3712
+file    = 02_claude.man          /man/claude.man                  8f9c31bf 441
+file    = 03_claude.lnk          /links/claude.lnk                8f5782e0 89
+file    = 04_claude.bmp          /links/claude.bmp                f14a7159 6966
