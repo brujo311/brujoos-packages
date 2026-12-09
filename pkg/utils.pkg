@@ -1,0 +1,26 @@
+# utils 1.0.0: made by tools/mkpkg.py from tools/packages/utils.package
+name    = utils
+version = 1.0.0
+desc    = the everyday tools in one image: edit nc paint bitmap bt nrf lcdbench (utils <tool>)
+api     = 13
+boards  = any
+ram     = 3604
+dir     = /links
+dir     = /paint
+file    = 01_utils.bin           /bin/utils.bin                   57d0448b 40756
+file    = 02_utils.man           /man/utils.man                   c8706878 519
+config  = 03_utils.cnf           /conf/utils.cnf                  e3010e7a 1673
+file    = 04_bitmap.lnk          /links/bitmap.lnk                c2301693 114
+file    = 05_bitmap.bmp          /links/bitmap.bmp                6213335a 6966
+file    = 06_btcfg.lnk           /links/btcfg.lnk                 2495be11 120
+file    = 07_btcfg.bmp           /links/btcfg.bmp                 5730e364 6966
+file    = 08_edit.lnk            /links/edit.lnk                  3f843fc5 98
+file    = 09_edit.bmp            /links/edit.bmp                  d7067ca5 6966
+file    = 10_lcdbench.lnk        /links/lcdbench.lnk              ff4e67f8 101
+file    = 11_lcdbench.bmp        /links/lcdbench.bmp              f95acb4a 6966
+file    = 12_nc.lnk              /links/nc.lnk                    1c0669b6 85
+file    = 13_nc.bmp              /links/nc.bmp                    e678b865 6966
+file    = 14_nrf.lnk             /links/nrf.lnk                   76f7c588 126
+file    = 15_nrf.bmp             /links/nrf.bmp                   bf4849b2 6966
+file    = 16_paint.lnk           /links/paint.lnk                 f0a91530 84
+file    = 17_paint.bmp           /links/paint.bmp                 3167ffd4 6966

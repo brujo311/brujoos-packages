@@ -18,3 +18,4 @@ pacman           1.0.0      0b8a03ee
 paint            1.0.0      535ab7df
 plat             1.0.0      21d53164
 shot             1.0.0      9c8767ad
+utils            1.0.0      4f280c23
