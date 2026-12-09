@@ -1,0 +1,8 @@
+# bt-utils 1.0.0: made by tools/mkpkg.py from sdk/programs/bt-utils/package
+name    = bt-utils
+version = 1.0.0
+desc    = set up the HC-05 Bluetooth module: name, PIN, UART (run bt-utils)
+api     = 9
+boards  = f103 f411
+ram     = 3600
+file    = 01_bt-utils.bin        /bin/bt-utils.bin                7a7d7555 3716
