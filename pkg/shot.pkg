@@ -1,0 +1,9 @@
+# shot 1.0.0: made by tools/mkpkg.py from sdk/programs/shot/package
+name    = shot
+version = 1.0.0
+desc    = LCD screenshot over Bluetooth, tools/bt_shot.py on the PC (run shot &)
+api     = 12
+boards  = any
+ram     = 3196
+file    = 01_shot.bin            /bin/shot.bin                    f28f9038 908
+file    = 02_shot.man            /man/shot.man                    b71f1219 552
