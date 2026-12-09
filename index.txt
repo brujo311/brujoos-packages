@@ -7,4 +7,5 @@ claude           1.0.0      c015dc9a
 code             1.0.0      26f4cf57
 edit             1.0.0      e5ffc85a
 esp32            0.5        30fde508
+filedlg          1.0.0      1c200f7c
 plat             1.0.0      21d53164

@@ -1,0 +1,9 @@
+# filedlg 1.0.0: made by tools/mkpkg.py from sdk/programs/filedlg/package
+name    = filedlg
+version = 1.0.0
+desc    = Open / Save as / Folder dialog for programs and scripts (run filedlg)
+api     = 14
+boards  = any
+ram     = 8136
+file    = 01_filedlg.bin         /bin/filedlg.bin                 d7774aa9 9048
+file    = 02_filedlg.man         /man/filedlg.man                 f197af57 553
