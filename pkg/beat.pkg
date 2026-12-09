@@ -1,0 +1,9 @@
+# beat 1.0.0: made by tools/mkpkg.py from sdk/programs/beat/package
+name    = beat
+version = 1.0.0
+desc    = background task demo: blinks LED D3, logs to a file (run beat [ms] [count] [log] &)
+api     = 12
+boards  = any
+ram     = 624
+file    = 01_beat.bin            /bin/beat.bin                    6473236f 676
+file    = 02_beat.man            /man/beat.man                    428f0b81 254
