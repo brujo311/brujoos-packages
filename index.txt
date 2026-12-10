@@ -11,7 +11,7 @@ filedlg          1.0.0      1c200f7c
 fonts            1.0.0      203ee925
 gedit            1.0.0      80a462e3
 hello            1.0.0      1ba37217
-lcdbench         1.0.0      35fe868e
+lcdbench         1.0.1      d3753769
 mems19           1.0.0      424c7d60
 nc               1.0.1      1a381a13
 nrf              1.1.0      1e17edd3
