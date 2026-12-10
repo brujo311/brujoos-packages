@@ -21,4 +21,4 @@ plat             1.0.0      21d53164
 plat3d           1.0.0      953c73d3
 shot             1.0.0      9c8767ad
 utils            1.0.0      48f3f06a
-wui              1.0.0      41ab603b
+wui              1.1.0      597b6ae3
