@@ -1,20 +1,20 @@
-# brujoos-h723 2.3.0: made by tools/mkpkg.py from tools/packages/brujoos-h723.package
+# brujoos-h723 2.4.0: made by tools/mkpkg.py from tools/packages/brujoos-h723.package
 name    = brujoos-h723
-version = 2.3.0
+version = 2.4.0
 desc    = BrujoOS for the MINICOM 6 (STM32H723VE): installed by update, the MINICOM restarts
 api     = 1
 boards  = h723
-file    = 01_brujoos-h723.bin    /bin/brujoos-h723.bin            23a25492 200728
-file    = 02_merge.man           /man/merge.man                   bd4f7697 1114
-file    = 03_wish.man            /man/wish.man                    48402224 883
-file    = 04_cnf.man             /man/cnf.man                     b7d200ed 1078
-file    = 05_power.man           /man/power.man                   04706089 365
+file    = 01_brujoos-h723.bin    /bin/brujoos-h723.bin            f75b449f 201524
+file    = 02_merge.man           /man/merge.man                   c8b73b94 1163
+file    = 03_wish.man            /man/wish.man                    6fe82ead 742
+file    = 04_cnf.man             /man/cnf.man                     6c757417 777
+file    = 05_power.man           /man/power.man                   ac801f8d 199
 file    = 06_bat.man             /man/bat.man                     a864c329 748
 file    = 07_font.man            /man/font.man                    bcd4ad5f 546
-file    = 08_shot.man            /man/shot.man                    f8a4c2a7 554
-file    = 09_chpwd.man           /man/chpwd.man                   9420cf99 144
-file    = 10_prog.man            /man/prog.man                    37f44ff0 657
-file    = 11_sysop.man           /man/sysop.man                   ad93c7f5 224
-file    = 12_bt.man              /man/bt.man                      642a9ffe 603
-file    = 13_fg.man              /man/fg.man                      bd70d36a 603
+file    = 08_shot.man            /man/shot.man                    b71f1219 552
+file    = 09_chpwd.man           /man/chpwd.man                   0c467d4e 142
+file    = 10_prog.man            /man/prog.man                    ec98c3ac 655
+file    = 11_sysop.man           /man/sysop.man                   921341f4 222
+file    = 12_bt.man              /man/bt.man                      7a2b3b45 601
+file    = 13_fg.man              /man/fg.man                      673604cd 597
 file    = 14_help.txt            /man/help.txt                    31c2ace6 3076

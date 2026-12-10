@@ -4,7 +4,7 @@
 beat             1.0.0      2a7ef71a 12  any        -        background task demo: blinks LED D3, logs to a file (run beat [ms] [count] [log] &)
 bitmap           1.0.1      2b01663c 4   any        -        show a .bmp picture (run bitmap <file.bmp>)
 brujoos-base     1.0.0      4856f116 15  any        -        system files for a fresh card: all man pages and help (mksys installs it)
-brujoos-h723     2.3.0      a3cb5e9e 1   h723       -        BrujoOS for the MINICOM 6 (STM32H723VE): installed by update, the MINICOM restarts
+brujoos-h723     2.4.0      6e51680a 1   h723       -        BrujoOS for the MINICOM 6 (STM32H723VE): installed by update, the MINICOM restarts
 bt-utils         1.0.1      430ba854 9   f103,f411  -        set up the HC-05 Bluetooth module: name, PIN, UART (run bt-utils)
 claude           1.0.0      c015dc9a 8   any        -        talk to Claude from MINICOM, with tools/claude_bridge.py on the PC (run claude)
 code             1.1.1      268fb9eb 14  any        filedlg  the programmer's editor: colours, checks for C, scripts, .cnf (run code; /conf/code.cnf)
