@@ -1,12 +1,13 @@
-# mems19 1.0.0: made by tools/mkpkg.py from sdk/programs/mems19/package
+# mems19 1.0.1: made by tools/mkpkg.py from sdk/programs/mems19/package
 name    = mems19
-version = 1.0.0
+version = 1.0.1
 desc    = Lucas MEMS 1.9 diagnostics through the m328-nRF node, forms or console (run mems19)
 api     = 14
 boards  = any
 ram     = 7728
+depends = filedlg
 dir     = /forms
-file    = 01_mems19.bin          /bin/mems19.bin                  c0e38917 64588
+file    = 01_mems19.bin          /bin/mems19.bin                  8584f193 64932
 file    = 02_mems19.man          /man/mems19.man                  c146d637 649
 config  = 03_mems19.cnf          /conf/mems19.cnf                 c136f239 1812
 config  = 04_mems19.frm          /forms/mems19.frm                3ff2d875 9331
