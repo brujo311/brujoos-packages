@@ -1,7 +1,7 @@
 # BrujoOS packages: name  version  crc32 of pkg/<name>.pkg   (made by tools/mkpkg.py)
 beat             1.0.0      2a7ef71a
 bitmap           1.0.1      2b01663c
-brujoos-h723     2.2        40ce11ef
+brujoos-h723     2.2.1      43d3423e
 bt-utils         1.0.1      430ba854
 claude           1.0.0      c015dc9a
 code             1.1.0      d17f1252
