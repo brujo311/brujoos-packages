@@ -1,9 +1,9 @@
 # utils 1.0.0: made by tools/mkpkg.py from tools/packages/utils.package
 name    = utils
 version = 1.0.0
-desc    = the everyday tools in one image: edit nc paint bitmap bt nrf lcdbench (utils <tool>)
+desc    = MINICOM 5: edit nc paint bitmap bt nrf lcdbench in one flash image (utils <tool>)
 api     = 13
-boards  = any
+boards  = f103 f411
 ram     = 3604
 dir     = /links
 dir     = /paint
