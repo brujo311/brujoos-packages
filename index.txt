@@ -8,6 +8,7 @@ code             1.0.0      26f4cf57
 edit             1.0.0      e5ffc85a
 esp32            0.5        30fde508
 filedlg          1.0.0      1c200f7c
+fonts            1.0.0      203ee925
 gedit            1.0.0      80a462e3
 hello            1.0.0      1ba37217
 lcdbench         1.0.0      35fe868e

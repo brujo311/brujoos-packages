@@ -1,0 +1,18 @@
+# fonts 1.0.0: made by tools/mkpkg.py from tools/packages/fonts.package
+name    = fonts
+version = 1.0.0
+desc    = monospaced fonts for wish, code and wui: DejaVu Sans Mono 10-24, bold, Meslo (man fonts)
+api     = 1
+boards  = any
+dir     = /fonts
+file    = 01_dejavu10.fnt        /fonts/dejavu10.fnt              8856c8f7 1156
+file    = 02_dejavu12.fnt        /fonts/dejavu12.fnt              cc32f09e 1346
+file    = 03_dejavu14.fnt        /fonts/dejavu14.fnt              beae0fca 1536
+file    = 04_dejavu16.fnt        /fonts/dejavu16.fnt              d7184681 1726
+file    = 05_dejavu20.fnt        /fonts/dejavu20.fnt              ab841fbe 3151
+file    = 06_dejavu24.fnt        /fonts/dejavu24.fnt              e0178d6f 4006
+file    = 07_dejavb12.fnt        /fonts/dejavb12.fnt              91336d6e 1346
+file    = 08_dejavb16.fnt        /fonts/dejavb16.fnt              5347eadf 1726
+file    = 09_meslo12.fnt         /fonts/meslo12.fnt               a3080589 1346
+file    = 10_meslo16.fnt         /fonts/meslo16.fnt               4ca17532 1536
+file    = 11_fonts.man           /man/fonts.man                   96ef393a 851
