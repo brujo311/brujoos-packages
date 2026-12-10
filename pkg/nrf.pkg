@@ -1,8 +1,12 @@
-# nrf 1.0.0: made by tools/mkpkg.py from sdk/programs/nrf/package
+# nrf 1.1.0: made by tools/mkpkg.py from sdk/programs/nrf/package
 name    = nrf
-version = 1.0.0
-desc    = nRF24L01(+) radio tools: setup, registers, channel scan (run nrf; also in utils)
+version = 1.1.0
+desc    = nRF24L01(+) radio tools: setup, registers, channel scan (run nrf; /conf/nrf.cnf)
 api     = 9
 boards  = any
-ram     = 5732
-file    = 01_nrf.bin             /bin/nrf.bin                     32ad7cdf 6104
+ram     = 5948
+dir     = /links
+file    = 01_nrf.bin             /bin/nrf.bin                     d007a985 6324
+config  = 02_nrf.cnf             /conf/nrf.cnf                    0ed9a8f6 290
+file    = 03_nrf.lnk             /links/nrf.lnk                   76f7c588 126
+file    = 04_nrf.bmp             /links/nrf.bmp                   bf4849b2 6966
