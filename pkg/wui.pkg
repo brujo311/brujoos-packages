@@ -1,10 +1,11 @@
-# wui 1.1.0: made by tools/mkpkg.py from sdk/programs/wui/package
+# wui 1.1.1: made by tools/mkpkg.py from sdk/programs/wui/package
 name    = wui
-version = 1.1.0
+version = 1.1.1
 desc    = the MINICOM GUI: launcher, forms, form editor, Utilities shortcuts (run wui)
 api     = 13
 boards  = any
 ram     = 7324
+depends = filedlg
 dir     = /icons
 dir     = /forms
 dir     = /links

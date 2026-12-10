@@ -23,4 +23,4 @@ plat             1.0.0      21d53164 10  any        -        platform game engin
 plat3d           1.0.0      953c73d3 10  h723       -        3D platform game engine (block worlds, chase camera), with the demo Sky Islands (run plat3d)
 shot             1.0.0      9c8767ad 12  any        -        LCD screenshot over Bluetooth, tools/bt_shot.py on the PC (run shot &)
 utils            1.0.0      48f3f06a 13  f103,f411  -        MINICOM 5: edit nc paint bitmap bt nrf lcdbench in one flash image (utils <tool>)
-wui              1.1.0      597b6ae3 13  any        -        the MINICOM GUI: launcher, forms, form editor, Utilities shortcuts (run wui)
+wui              1.1.1      7a301f1f 13  any        filedlg  the MINICOM GUI: launcher, forms, form editor, Utilities shortcuts (run wui)
