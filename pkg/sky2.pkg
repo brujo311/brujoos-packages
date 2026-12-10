@@ -1,0 +1,14 @@
+# sky2 1.0.0: made by tools/mkpkg.py from tools/packages/sky2.package
+name    = sky2
+version = 1.0.0
+desc    = Sky Islands full screen (480x320, 1x) for plat3d 1.1.0 or newer (run plat3d sky2)
+api     = 1
+boards  = h723
+depends = plat3d
+dir     = /games/sky2
+config  = 01_game.cnf            /games/sky2/game.cnf             1011900f 1320
+file    = 02_tiles.dat           /games/sky2/tiles.dat            6a9b314f 3367
+file    = 03_sprites.dat         /games/sky2/sprites.dat          70fbce08 5220
+file    = 04_title.dat           /games/sky2/title.dat            ebcee135 256
+file    = 05_level1.dat          /games/sky2/level1.dat           70c8427f 2357
+file    = 06_level2.dat          /games/sky2/level2.dat           f1dde555 2373

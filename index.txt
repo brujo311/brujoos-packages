@@ -22,5 +22,6 @@ paint            1.1.1      8211cc79 13  any        filedlg  draw with the touch
 plat             1.0.0      21d53164 10  any        -        platform game engine, with the demo game (run plat)
 plat3d           1.1.0      1191065d 10  h723       -        3D platform game engine (block worlds, chase camera), with the demo Sky Islands (run plat3d)
 shot             1.0.0      9c8767ad 12  any        -        LCD screenshot over Bluetooth, tools/bt_shot.py on the PC (run shot &)
+sky2             1.0.0      b7d36564 1   h723       plat3d   Sky Islands full screen (480x320, 1x) for plat3d 1.1.0 or newer (run plat3d sky2)
 utils            1.0.0      48f3f06a 13  f103,f411  -        MINICOM 5: edit nc paint bitmap bt nrf lcdbench in one flash image (utils <tool>)
 wui              1.1.1      7a301f1f 13  any        filedlg  the MINICOM GUI: launcher, forms, form editor, Utilities shortcuts (run wui)
