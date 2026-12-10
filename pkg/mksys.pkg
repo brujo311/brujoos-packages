@@ -1,0 +1,9 @@
+# mksys 1.0.0: made by tools/mkpkg.py from sdk/programs/mksys/package
+name    = mksys
+version = 1.0.0
+desc    = make a system card: format, folders, default /conf files, then (Wi-Fi) man pages and programs (run mksys <sda|sdb>)
+api     = 15
+boards  = any
+ram     = 20288
+file    = 01_mksys.bin           /bin/mksys.bin                   acb2b524 19116
+file    = 02_mksys.man           /man/mksys.man                   640b8fc3 790

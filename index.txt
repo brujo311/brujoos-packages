@@ -3,6 +3,7 @@
 # "#+" lines: the newest of an older major, in pkg/<name>-<version>.pkg (merge -f <name>-<version>)
 beat             1.0.0      2a7ef71a 12  any        -        background task demo: blinks LED D3, logs to a file (run beat [ms] [count] [log] &)
 bitmap           1.0.1      2b01663c 4   any        -        show a .bmp picture (run bitmap <file.bmp>)
+brujoos-base     1.0.0      4856f116 15  any        -        system files for a fresh card: all man pages and help (mksys installs it)
 brujoos-h723     2.3.0      a3cb5e9e 1   h723       -        BrujoOS for the MINICOM 6 (STM32H723VE): installed by update, the MINICOM restarts
 bt-utils         1.0.1      430ba854 9   f103,f411  -        set up the HC-05 Bluetooth module: name, PIN, UART (run bt-utils)
 claude           1.0.0      c015dc9a 8   any        -        talk to Claude from MINICOM, with tools/claude_bridge.py on the PC (run claude)
@@ -15,6 +16,8 @@ gedit            1.0.0      80a462e3 13  any        plat     game editor for pla
 hello            1.0.0      1ba37217 1   any        -        the smallest MINICOM program, and a template (run hello [name])
 lcdbench         1.0.1      d3753769 6   any        -        LCD / input / CPU timings (run lcdbench; also in utils)
 mems19           1.0.1      08606b84 14  any        filedlg  Lucas MEMS 1.9 diagnostics through the m328-nRF node, forms or console (run mems19)
+mkfs             1.0.0      9827185b 15  any        -        format an SD card FAT32, sda or sdb: all files are lost (run mkfs <sda|sdb>)
+mksys            1.0.0      0d1e4cc8 15  any        -        make a system card: format, folders, default /conf files, then (Wi-Fi) man pages and programs (run mksys <sda|sdb>)
 nc               1.0.1      1a381a13 7   any        -        two-panel file manager, Norton Commander style (run nc; also in utils)
 nrf              1.1.0      1e17edd3 9   any        -        nRF24L01(+) radio tools: setup, registers, channel scan (run nrf; /conf/nrf.cnf)
 pacman           1.0.0      0b8a03ee 1   any        -        maze game (run pacman)

@@ -1,0 +1,9 @@
+# mkfs 1.0.0: made by tools/mkpkg.py from sdk/programs/mkfs/package
+name    = mkfs
+version = 1.0.0
+desc    = format an SD card FAT32, sda or sdb: all files are lost (run mkfs <sda|sdb>)
+api     = 15
+boards  = any
+ram     = 4824
+file    = 01_mkfs.bin            /bin/mkfs.bin                    880a6eef 4576
+file    = 02_mkfs.man            /man/mkfs.man                    af1c14ca 594
