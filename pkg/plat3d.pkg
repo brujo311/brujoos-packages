@@ -1,14 +1,14 @@
-# plat3d 1.0.0: made by tools/mkpkg.py from sdk/programs/plat3d/package
+# plat3d 1.1.0: made by tools/mkpkg.py from sdk/programs/plat3d/package
 name    = plat3d
-version = 1.0.0
+version = 1.1.0
 desc    = 3D platform game engine (block worlds, chase camera), with the demo Sky Islands (run plat3d)
 api     = 10
 boards  = h723
-ram     = 7456
+ram     = 7476
 dir     = /games/sky
-file    = 01_plat3d.bin          /bin/plat3d.bin                  c71e4c65 21656
-file    = 02_plat3d.man          /man/plat3d.man                  6d9136cd 900
-config  = 03_game.cnf            /games/sky/game.cnf              ca4a8592 1117
+file    = 01_plat3d.bin          /bin/plat3d.bin                  e8296d91 22464
+file    = 02_plat3d.man          /man/plat3d.man                  45f41e40 995
+config  = 03_game.cnf            /games/sky/game.cnf              ff6284f8 1297
 file    = 04_tiles.dat           /games/sky/tiles.dat             6a9b314f 3367
 file    = 05_sprites.dat         /games/sky/sprites.dat           70fbce08 5220
 file    = 06_title.dat           /games/sky/title.dat             a2c87fa4 250
