@@ -4,7 +4,7 @@ bitmap           1.0.0      94573df7
 brujoos-h723     2.1        4636e0f6
 bt-utils         1.0.0      c61aff7b
 claude           1.0.0      c015dc9a
-code             1.0.0      26f4cf57
+code             1.1.0      d17f1252
 edit             1.0.0      e5ffc85a
 esp32            0.5        30fde508
 filedlg          1.0.0      1c200f7c

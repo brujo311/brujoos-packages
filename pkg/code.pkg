@@ -1,9 +1,13 @@
-# code 1.0.0: made by tools/mkpkg.py from sdk/programs/code/package
+# code 1.1.0: made by tools/mkpkg.py from sdk/programs/code/package
 name    = code
-version = 1.0.0
-desc    = the programmer's editor: syntax colours, checks for C, scripts and .cnf files (run code)
+version = 1.1.0
+desc    = the programmer's editor: colours, checks for C, scripts, .cnf (run code; /conf/code.cnf)
 api     = 14
 boards  = any
-ram     = 6964
-file    = 01_code.bin            /bin/code.bin                    1dfb07c6 46632
-file    = 02_code.man            /man/code.man                    398dc992 614
+ram     = 7012
+dir     = /links
+file    = 01_code.bin            /bin/code.bin                    27663d22 47416
+file    = 02_code.man            /man/code.man                    5533abee 671
+config  = 03_code.cnf            /conf/code.cnf                   35a4255c 1109
+file    = 04_code.lnk            /links/code.lnk                  211e30a6 87
+file    = 05_code.bmp            /links/code.bmp                  290d73fe 6966
