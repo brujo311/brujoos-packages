@@ -18,7 +18,7 @@ mems19           1.0.0      424c7d60 14  any        -        Lucas MEMS 1.9 diag
 nc               1.0.1      1a381a13 7   any        -        two-panel file manager, Norton Commander style (run nc; also in utils)
 nrf              1.1.0      1e17edd3 9   any        -        nRF24L01(+) radio tools: setup, registers, channel scan (run nrf; /conf/nrf.cnf)
 pacman           1.0.0      0b8a03ee 1   any        -        maze game (run pacman)
-paint            1.1.0      2118fc0d 13  any        -        draw with the touch screen, save as BMP (run paint; settings in /conf/paint.cnf)
+paint            1.1.1      8211cc79 13  any        filedlg  draw with the touch screen, save as BMP (run paint; settings in /conf/paint.cnf)
 plat             1.0.0      21d53164 10  any        -        platform game engine, with the demo game (run plat)
 plat3d           1.0.0      953c73d3 10  h723       -        3D platform game engine (block worlds, chase camera), with the demo Sky Islands (run plat3d)
 shot             1.0.0      9c8767ad 12  any        -        LCD screenshot over Bluetooth, tools/bt_shot.py on the PC (run shot &)
