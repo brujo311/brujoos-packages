@@ -13,7 +13,7 @@ gedit            1.0.0      80a462e3
 hello            1.0.0      1ba37217
 lcdbench         1.0.0      35fe868e
 mems19           1.0.0      424c7d60
-nc               1.0.0      9b517b21
+nc               1.0.1      1a381a13
 nrf              1.0.0      91ec36fc
 pacman           1.0.0      0b8a03ee
 paint            1.1.0      2118fc0d
