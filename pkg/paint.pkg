@@ -1,10 +1,14 @@
-# paint 1.0.0: made by tools/mkpkg.py from sdk/programs/paint/package
+# paint 1.1.0: made by tools/mkpkg.py from sdk/programs/paint/package
 name    = paint
-version = 1.0.0
-desc    = draw with the touch screen, save as BMP (run paint; also in utils)
+version = 1.1.0
+desc    = draw with the touch screen, save as BMP (run paint; settings in /conf/paint.cnf)
 api     = 13
 boards  = any
 ram     = 264
 dir     = /paint
-file    = 01_paint.bin           /bin/paint.bin                   88a851ea 15384
+dir     = /links
+file    = 01_paint.bin           /bin/paint.bin                   c6674987 15772
 file    = 02_paint.man           /man/paint.man                   f72c6cdc 877
+config  = 03_paint.cnf           /conf/paint.cnf                  599da6d5 330
+file    = 04_paint.lnk           /links/paint.lnk                 f0a91530 84
+file    = 05_paint.bmp           /links/paint.bmp                 3167ffd4 6966
