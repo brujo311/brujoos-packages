@@ -2,7 +2,7 @@
 beat             1.0.0      2a7ef71a
 bitmap           1.0.1      2b01663c
 brujoos-h723     2.1        4636e0f6
-bt-utils         1.0.0      c61aff7b
+bt-utils         1.0.1      430ba854
 claude           1.0.0      c015dc9a
 code             1.1.0      d17f1252
 edit             1.1.0      d83ecc28
