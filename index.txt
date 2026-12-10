@@ -6,7 +6,7 @@ bitmap           1.0.1      2b01663c 4   any        -        show a .bmp picture
 brujoos-h723     2.2.1      43d3423e 1   h723       -        BrujoOS for the MINICOM 6 (STM32H723VE): installed by update, the MINICOM restarts
 bt-utils         1.0.1      430ba854 9   f103,f411  -        set up the HC-05 Bluetooth module: name, PIN, UART (run bt-utils)
 claude           1.0.0      c015dc9a 8   any        -        talk to Claude from MINICOM, with tools/claude_bridge.py on the PC (run claude)
-code             1.1.0      d17f1252 14  any        -        the programmer's editor: colours, checks for C, scripts, .cnf (run code; /conf/code.cnf)
+code             1.1.1      268fb9eb 14  any        filedlg  the programmer's editor: colours, checks for C, scripts, .cnf (run code; /conf/code.cnf)
 edit             1.1.0      d83ecc28 13  any        -        the text editor, standalone (run edit <file>; settings in /conf/edit.cnf)
 esp32            0.5        30fde508 1   h723       -        MINICOM 6 ESP32 firmware: Bluetooth shell + keyboards, Wi-Fi, fast link (installed by update)
 filedlg          1.0.0      1c200f7c 14  any        -        Open / Save as / Folder dialog for programs and scripts (run filedlg)
