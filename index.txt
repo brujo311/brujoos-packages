@@ -14,6 +14,7 @@ filedlg          1.0.0      1c200f7c 14  any        -        Open / Save as / Fo
 fonts            1.0.0      203ee925 1   any        -        monospaced fonts for wish, code and wui: DejaVu Sans Mono 10-24, bold, Meslo (man fonts)
 gedit            1.0.0      80a462e3 13  any        plat     game editor for plat: tiles, sprites, levels, title (run gedit)
 hello            1.0.0      1ba37217 1   any        -        the smallest MINICOM program, and a template (run hello [name])
+jet              1.0.0      180a8233 1   h723       -        Jet Studio games (3D, by fedyfausto and CubeCoders, MIT): jet <game>, needs BrujoOS 2.4.1 (update)
 lcdbench         1.0.1      d3753769 6   any        -        LCD / input / CPU timings (run lcdbench; also in utils)
 mems19           1.0.1      08606b84 14  any        filedlg  Lucas MEMS 1.9 diagnostics through the m328-nRF node, forms or console (run mems19)
 mkfs             1.0.0      9827185b 15  any        -        format an SD card FAT32, sda or sdb: all files are lost (run mkfs <sda|sdb>)

@@ -1,0 +1,15 @@
+# jet 1.0.0: made by tools/mkpkg.py from tools/packages/jet.package
+name    = jet
+version = 1.0.0
+desc    = Jet Studio games (3D, by fedyfausto and CubeCoders, MIT): jet <game>, needs BrujoOS 2.4.1 (update)
+api     = 1
+boards  = h723
+dir     = /games/jet
+file    = 01_jetplay.bin         /games/jet/jetplay.bin           ef8c076d 375780
+file    = 02_jet_blaster.jetpack /games/jet/jet_blaster.jetpack   b6900e55 55847
+file    = 03_first_world.jetpack /games/jet/first_world.jetpack   48ae9ef5 146593
+file    = 04_textured_boxes.jetpack /games/jet/textured_boxes.jetpack 5b761bd3 28088
+file    = 05_physics_demo.jetpack /games/jet/physics_demo.jetpack  799b07aa 47217
+file    = 06_tropical_island.jetpack /games/jet/tropical_island.jetpack e600d602 83231
+file    = 07_skeleton_demo.jetpack /games/jet/skeleton_demo.jetpack cc2a7967 81805
+file    = 08_jetrun.jetpack      /games/jet/jetrun.jetpack        304bc7e7 398192
