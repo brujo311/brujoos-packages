@@ -1,10 +1,10 @@
-# brujoos-h723 2.4.0: made by tools/mkpkg.py from tools/packages/brujoos-h723.package
+# brujoos-h723 2.4.1: made by tools/mkpkg.py from tools/packages/brujoos-h723.package
 name    = brujoos-h723
-version = 2.4.0
+version = 2.4.1
 desc    = BrujoOS for the MINICOM 6 (STM32H723VE): installed by update, the MINICOM restarts
 api     = 1
 boards  = h723
-file    = 01_brujoos-h723.bin    /bin/brujoos-h723.bin            f75b449f 201524
+file    = 01_brujoos-h723.bin    /bin/brujoos-h723.bin            e51b36a0 204048
 file    = 02_merge.man           /man/merge.man                   c8b73b94 1163
 file    = 03_wish.man            /man/wish.man                    6fe82ead 742
 file    = 04_cnf.man             /man/cnf.man                     6c757417 777
