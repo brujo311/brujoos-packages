@@ -1,0 +1,9 @@
+# clk 1.0.0: made by tools/mkpkg.py from sdk/programs/clk/package
+name    = clk
+version = 1.0.0
+desc    = the CPU clock multiplier, 96 to 520 MHz (clk, clk 200, clk x60, clk default)
+api     = 16
+boards  = h723
+ram     = 1328
+file    = 01_clk.bin             /bin/clk.bin                     f0e8aa1a 1456
+file    = 02_clk.man             /man/clk.man                     3f515e70 592
