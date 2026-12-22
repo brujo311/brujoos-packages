@@ -1,20 +1,21 @@
-# brujoos-h723 2.4.1: made by tools/mkpkg.py from tools/packages/brujoos-h723.package
+# brujoos-h723 2.5.1: made by tools/mkpkg.py from tools/packages/brujoos-h723.package
 name    = brujoos-h723
-version = 2.4.1
+version = 2.5.1
 desc    = BrujoOS for the MINICOM 6 (STM32H723VE): installed by update, the MINICOM restarts
 api     = 1
 boards  = h723
-file    = 01_brujoos-h723.bin    /bin/brujoos-h723.bin            e51b36a0 204048
-file    = 02_merge.man           /man/merge.man                   c8b73b94 1163
-file    = 03_wish.man            /man/wish.man                    6fe82ead 742
-file    = 04_cnf.man             /man/cnf.man                     6c757417 777
-file    = 05_power.man           /man/power.man                   ac801f8d 199
-file    = 06_bat.man             /man/bat.man                     a864c329 748
-file    = 07_font.man            /man/font.man                    bcd4ad5f 546
-file    = 08_shot.man            /man/shot.man                    b71f1219 552
-file    = 09_chpwd.man           /man/chpwd.man                   0c467d4e 142
-file    = 10_prog.man            /man/prog.man                    ec98c3ac 655
-file    = 11_sysop.man           /man/sysop.man                   921341f4 222
-file    = 12_bt.man              /man/bt.man                      7a2b3b45 601
-file    = 13_fg.man              /man/fg.man                      673604cd 597
-file    = 14_help.txt            /man/help.txt                    31c2ace6 3076
+file    = 01_brujoos-h723.bin    /bin/brujoos-h723.bin            8a868d07 207784
+file    = 02_merge.man           /man/merge.man                   5f4b4ad7 1384
+file    = 03_alias.man           /man/alias.man                   2e71a81d 596
+file    = 04_wish.man            /man/wish.man                    6fe82ead 742
+file    = 05_cnf.man             /man/cnf.man                     6c757417 777
+file    = 06_power.man           /man/power.man                   ac801f8d 199
+file    = 07_bat.man             /man/bat.man                     a864c329 748
+file    = 08_font.man            /man/font.man                    bcd4ad5f 546
+file    = 09_shot.man            /man/shot.man                    b71f1219 552
+file    = 10_chpwd.man           /man/chpwd.man                   0c467d4e 142
+file    = 11_prog.man            /man/prog.man                    ec98c3ac 655
+file    = 12_sysop.man           /man/sysop.man                   921341f4 222
+file    = 13_bt.man              /man/bt.man                      7a2b3b45 601
+file    = 14_fg.man              /man/fg.man                      673604cd 597
+file    = 15_help.txt            /man/help.txt                    8841a552 3143
