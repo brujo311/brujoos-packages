@@ -1,11 +1,11 @@
-# jet 1.1.0: made by tools/mkpkg.py from tools/packages/jet.package
+# jet 1.1.1: made by tools/mkpkg.py from tools/packages/jet.package
 name    = jet
-version = 1.1.0
-desc    = Jet Studio games (3D, by fedyfausto and CubeCoders, MIT): jet <game>, Fn+Q quits; best with BrujoOS 2.5.3 (update)
+version = 1.1.1
+desc    = Jet Studio games (3D, by fedyfausto and CubeCoders, MIT): jet <game>, Fn+Q quits; best with BrujoOS 2.5.4 (update)
 api     = 1
 boards  = h723
 dir     = /games/jet
-file    = 01_jetplay.bin         /games/jet/jetplay.bin           5dd614f7 389688
+file    = 01_jetplay.bin         /games/jet/jetplay.bin           93f4a3a5 427016
 file    = 02_jet_blaster.jetpack /games/jet/jet_blaster.jetpack   b6900e55 55847
 file    = 03_first_world.jetpack /games/jet/first_world.jetpack   48ae9ef5 146593
 file    = 04_textured_boxes.jetpack /games/jet/textured_boxes.jetpack 5b761bd3 28088
