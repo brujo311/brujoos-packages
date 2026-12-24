@@ -1,8 +1,8 @@
-# jet 1.4.0: made by tools/mkpkg.py from tools/packages/jet.package
+# jet 1.5.0: made by tools/mkpkg.py from tools/packages/jet.package
 name    = jet
-version = 1.4.0
+version = 1.5.0
 desc    = player for Jet Studio games (by fedyfausto and CubeCoders, MIT); the games: merge -s jet. Fn+Q quits; best with BrujoOS 2.5.5 (update)
 api     = 1
 boards  = h723
 dir     = /games/jet
-file    = 01_jetplay.bin         /games/jet/jetplay.bin           58891361 448232
+file    = 01_jetplay.bin         /games/jet/jetplay.bin           be9d61ba 448592
