@@ -1,0 +1,10 @@
+# hyunsok-sim 1.0.0: made by tools/mkpkg.py from tools/packages/hyunsok-sim.package
+name    = hyunsok-sim
+version = 1.0.0
+desc    = Korail GT26 train simulator, needs jet 1.5.0: merge -i jet hyunsok-sim
+api     = 1
+boards  = h723
+depends = jet
+dir     = /games/jet
+alias   = hyunsok-sim jet hyunsok_sim
+file    = 01_hyunsok_sim.jetpack /games/jet/hyunsok_sim.jetpack   bc23b5f2 1132516
