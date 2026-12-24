@@ -1,0 +1,10 @@
+# jet-blaster 1.0.0: made by tools/mkpkg.py from tools/packages/jet-blaster.package
+name    = jet-blaster
+version = 1.0.0
+desc    = 2D space shooter, Jet Studio's example for jet (jet jet_blaster)
+api     = 1
+boards  = h723
+depends = jet
+dir     = /games/jet
+alias   = jet-blaster jet jet_blaster
+file    = 01_jet_blaster.jetpack /games/jet/jet_blaster.jetpack   b6900e55 55847
