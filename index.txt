@@ -32,5 +32,6 @@ plat3d           1.1.0      1191065d 10  h723       -        3D platform game en
 ruan-bros        1.0.0      087538a3 1   any        plat     Super Ruan Bros, a platform game in Gwangan Beach, for plat (run plat ruan)
 shot             1.0.0      9c8767ad 12  any        -        LCD screenshot over Bluetooth, tools/bt_shot.py on the PC (run shot &)
 sky2             1.0.1      1c16ac99 1   h723       plat3d   Sky Islands full screen (480x320, 1x) for plat3d 1.1.0 or newer (run plat3d sky2)
+textured-boxes   1.0.0      22fef631 1   h723       jet      spinning crates in 3D, Jet Studio's example for jet (jet textured_boxes)
 utils            1.0.0      48f3f06a 13  f103,f411  -        MINICOM 5: edit nc paint bitmap bt nrf lcdbench in one flash image (utils <tool>)
 wui              1.1.1      7a301f1f 13  any        filedlg  the MINICOM GUI: launcher, forms, form editor, Utilities shortcuts (run wui)

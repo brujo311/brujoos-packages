@@ -1,0 +1,10 @@
+# textured-boxes 1.0.0: made by tools/mkpkg.py from tools/packages/textured-boxes.package
+name    = textured-boxes
+version = 1.0.0
+desc    = spinning crates in 3D, Jet Studio's example for jet (jet textured_boxes)
+api     = 1
+boards  = h723
+depends = jet
+dir     = /games/jet
+alias   = textured-boxes jet textured_boxes
+file    = 01_textured_boxes.jetpack /games/jet/textured_boxes.jetpack 5b761bd3 28088
