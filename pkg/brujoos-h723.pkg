@@ -1,12 +1,12 @@
-# brujoos-h723 2.5.5: made by tools/mkpkg.py from tools/packages/brujoos-h723.package
+# brujoos-h723 2.6.0: made by tools/mkpkg.py from tools/packages/brujoos-h723.package
 name    = brujoos-h723
-version = 2.5.5
+version = 2.6.0
 desc    = BrujoOS for the MINICOM 6 (STM32H723VE): installed by update, the MINICOM restarts
 api     = 1
 boards  = h723
-file    = 01_brujoos-h723.bin    /bin/brujoos-h723.bin            2a8ace81 211304
-file    = 02_merge.man           /man/merge.man                   5f4b4ad7 1384
-file    = 03_alias.man           /man/alias.man                   2e71a81d 596
+file    = 01_brujoos-h723.bin    /bin/brujoos-h723.bin            0ce1103c 212584
+file    = 02_merge.man           /man/merge.man                   7a49032a 1689
+file    = 03_alias.man           /man/alias.man                   5cad30e6 649
 file    = 04_wish.man            /man/wish.man                    6fe82ead 742
 file    = 05_cnf.man             /man/cnf.man                     6c757417 777
 file    = 06_power.man           /man/power.man                   ac801f8d 199
@@ -19,5 +19,5 @@ file    = 12_sysop.man           /man/sysop.man                   921341f4 222
 file    = 13_bt.man              /man/bt.man                      7a2b3b45 601
 file    = 14_fg.man              /man/fg.man                      1697ccbf 645
 file    = 15_task.man            /man/task.man                    e2d4e342 553
-file    = 16_jet.man             /man/jet.man                     c06fb16b 756
+file    = 16_jet.man             /man/jet.man                     c9ac122d 883
 file    = 17_help.txt            /man/help.txt                    8841a552 3143
