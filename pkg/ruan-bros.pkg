@@ -1,0 +1,14 @@
+# ruan-bros 1.0.0: made by tools/mkpkg.py from tools/packages/ruan-bros.package
+name    = ruan-bros
+version = 1.0.0
+desc    = Super Ruan Bros, a platform game in Gwangan Beach, for plat (run plat ruan)
+api     = 1
+boards  = any
+depends = plat
+dir     = /games/ruan
+alias   = ruan-bros run plat ruan
+config  = 01_game.cnf            /games/ruan/game.cnf             2bb64cf6 458
+file    = 02_tiles.dat           /games/ruan/tiles.dat            3438169f 38743
+file    = 03_sprites.dat         /games/ruan/sprites.dat          a7b47488 12303
+file    = 04_title.dat           /games/ruan/title.dat            614ad069 394
+file    = 05_level1.dat          /games/ruan/level1.dat           62ebe6d5 2102
