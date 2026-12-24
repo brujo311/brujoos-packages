@@ -65,6 +65,7 @@ purpose and holds it there (`update` stays on 1.x until `merge -i wui`). A fix f
 | `ram` | RAM it needs to run, in bytes (`8K` allowed) |
 | `depends` | other packages it needs, space separated: merge and update install them too |
 | `dir` | a folder to make if missing (one per line) |
+| `alias` | `<name> <command line>`: typing the name runs the command (BrujoOS 2.6; older ones ignore it) |
 | `file` | `<asset> <destination> <crc32 hex> <size>`: replaced on every install |
 | `config` | same, but a copy changed on the MINICOM is kept: the new one is saved as `<destination>.new` |
 
@@ -79,13 +80,30 @@ file    = 01_plat.bin   /bin/plat.bin             5a1c33e0 11900
 config  = 02_game.cnf   /games/demo/game.cnf      77e01b2c 458
 ```
 
+## Games
+
+A game for `plat`, `plat3d` or `jet` has no program of its own, only files that one of them opens. Its package names
+what plays it in `depends` (installed first if it isn't there) and how to start it in `alias`:
+
+```
+name    = ruan-bros
+depends = plat
+dir     = /games/ruan
+alias   = ruan-bros run plat ruan
+config  = 01_game.cnf    /games/ruan/game.cnf    2bb64cf6 458
+file    = 02_tiles.dat   /games/ruan/tiles.dat   3438169f 38743
+```
+
+`merge -i ruan-bros`, then `ruan-bros` plays it. `merge -r ruan-bros` deletes the game, its folder (unless a save or a
+changed config is in it) and the alias; `plat` stays. `merge -s plat`, `merge -s jet` list the games.
+
 ## On the MINICOM
 
 | File | What |
 |---|---|
 | `/conf/pkg.cnf` | `repo = https://github.com/brujo311/brujoos-packages` (change it to use a fork) |
 | `/conf/pkg/installed.lst` | installed packages: `name version [hold]` (hold: stays on that major) |
-| `/conf/pkg/<name>.files` | each installed file with its CRC-32, for `merge -R` and to see whether a config was changed |
+| `/conf/pkg/<name>.files` | each installed file with its CRC-32, and the aliases, for `merge -r` and to see whether a config was changed |
 
 ## Making a package
 
