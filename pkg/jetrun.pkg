@@ -1,0 +1,10 @@
+# jetrun 1.0.0: made by tools/mkpkg.py from tools/packages/jetrun.package
+name    = jetrun
+version = 1.0.0
+desc    = 3D road race against the clock, Jet Studio's example for jet (jet jetrun)
+api     = 1
+boards  = h723
+depends = jet
+dir     = /games/jet
+alias   = jetrun jet jetrun
+file    = 01_jetrun.jetpack      /games/jet/jetrun.jetpack        304bc7e7 398192
