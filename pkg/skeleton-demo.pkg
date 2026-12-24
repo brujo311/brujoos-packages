@@ -1,0 +1,10 @@
+# skeleton-demo 1.0.0: made by tools/mkpkg.py from tools/packages/skeleton-demo.package
+name    = skeleton-demo
+version = 1.0.0
+desc    = walk and run a 3D robot, Jet Studio's example for jet (jet skeleton_demo)
+api     = 1
+boards  = h723
+depends = jet
+dir     = /games/jet
+alias   = skeleton-demo jet skeleton_demo
+file    = 01_skeleton_demo.jetpack /games/jet/skeleton_demo.jetpack cc2a7967 81805

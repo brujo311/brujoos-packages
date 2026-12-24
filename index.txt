@@ -32,6 +32,7 @@ plat             1.0.0      21d53164 10  any        -        platform game engin
 plat3d           1.1.0      1191065d 10  h723       -        3D platform game engine (block worlds, chase camera), with the demo Sky Islands (run plat3d)
 ruan-bros        1.0.0      087538a3 1   any        plat     Super Ruan Bros, a platform game in Gwangan Beach, for plat (run plat ruan)
 shot             1.0.0      9c8767ad 12  any        -        LCD screenshot over Bluetooth, tools/bt_shot.py on the PC (run shot &)
+skeleton-demo    1.0.0      19a75814 1   h723       jet      walk and run a 3D robot, Jet Studio's example for jet (jet skeleton_demo)
 sky2             1.0.1      1c16ac99 1   h723       plat3d   Sky Islands full screen (480x320, 1x) for plat3d 1.1.0 or newer (run plat3d sky2)
 textured-boxes   1.0.0      22fef631 1   h723       jet      spinning crates in 3D, Jet Studio's example for jet (jet textured_boxes)
 tropical-island  1.0.0      796737fd 1   h723       jet      a low-poly 3D island, Jet Studio's example for jet (jet tropical_island)
