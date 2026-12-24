@@ -17,7 +17,7 @@ first-world      1.0.0      07e5ea19 1   h723       jet      a first small 3D wo
 fonts            1.0.0      203ee925 1   any        -        monospaced fonts for wish, code and wui: DejaVu Sans Mono 10-24, bold, Meslo (man fonts)
 gedit            1.0.0      80a462e3 13  any        plat     game editor for plat: tiles, sprites, levels, title (run gedit)
 hello            1.0.0      1ba37217 1   any        -        the smallest MINICOM program, and a template (run hello [name])
-hyunseok-sim     2.0.0      41c9d4ce 1   h723       jet      Korail GT26, Seoul Line 1 trains, needs jet 1.5.0: merge -i jet hyunseok-sim
+hyunseok-sim     2.1.0      53c6e7e6 1   h723       jet      Korail GT26, Seoul Line 1 trains, needs jet 1.5.0: merge -i jet hyunseok-sim
 #+ hyunseok-sim     1.2.0      4ede9108 1   h723       jet      Korail GT26 train simulator, needs jet 1.5.0: merge -i jet hyunseok-sim
 hyunsok-sim      1.1.0      d3aa8f0a 1   h723       jet      Korail GT26 train simulator, needs jet 1.5.0: merge -i jet hyunsok-sim
 jet              1.5.0      52b575cb 1   h723       -        player for Jet Studio games (by fedyfausto and CubeCoders, MIT); the games: merge -s jet. Fn+Q quits; best with BrujoOS 2.5.5 (update)
