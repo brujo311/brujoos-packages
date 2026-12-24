@@ -1,0 +1,10 @@
+# tropical-island 1.0.0: made by tools/mkpkg.py from tools/packages/tropical-island.package
+name    = tropical-island
+version = 1.0.0
+desc    = a low-poly 3D island, Jet Studio's example for jet (jet tropical_island)
+api     = 1
+boards  = h723
+depends = jet
+dir     = /games/jet
+alias   = tropical-island jet tropical_island
+file    = 01_tropical_island.jetpack /games/jet/tropical_island.jetpack e600d602 83231
