@@ -1,0 +1,10 @@
+# first-world 1.0.0: made by tools/mkpkg.py from tools/packages/first-world.package
+name    = first-world
+version = 1.0.0
+desc    = a first small 3D world, arrow keys, Jet Studio's example for jet (jet first_world)
+api     = 1
+boards  = h723
+depends = jet
+dir     = /games/jet
+alias   = first-world jet first_world
+file    = 01_first_world.jetpack /games/jet/first_world.jetpack   48ae9ef5 146593
