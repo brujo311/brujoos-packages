@@ -1,0 +1,10 @@
+# physics-demo 1.0.0: made by tools/mkpkg.py from tools/packages/physics-demo.package
+name    = physics-demo
+version = 1.0.0
+desc    = 3D physics playground, collect the coins, Jet Studio's example for jet (jet physics_demo)
+api     = 1
+boards  = h723
+depends = jet
+dir     = /games/jet
+alias   = physics-demo jet physics_demo
+file    = 01_physics_demo.jetpack /games/jet/physics_demo.jetpack  799b07aa 47217

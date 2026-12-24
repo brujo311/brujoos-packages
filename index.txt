@@ -27,6 +27,7 @@ nc               1.0.1      1a381a13 7   any        -        two-panel file mana
 nrf              1.1.0      1e17edd3 9   any        -        nRF24L01(+) radio tools: setup, registers, channel scan (run nrf; /conf/nrf.cnf)
 pacman           1.0.0      0b8a03ee 1   any        -        maze game (run pacman)
 paint            1.1.1      8211cc79 13  any        filedlg  draw with the touch screen, save as BMP (run paint; settings in /conf/paint.cnf)
+physics-demo     1.0.0      b7f23876 1   h723       jet      3D physics playground, collect the coins, Jet Studio's example for jet (jet physics_demo)
 plat             1.0.0      21d53164 10  any        -        platform game engine, with the demo game (run plat)
 plat3d           1.1.0      1191065d 10  h723       -        3D platform game engine (block worlds, chase camera), with the demo Sky Islands (run plat3d)
 ruan-bros        1.0.0      087538a3 1   any        plat     Super Ruan Bros, a platform game in Gwangan Beach, for plat (run plat ruan)
