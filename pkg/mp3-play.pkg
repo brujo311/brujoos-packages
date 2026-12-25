@@ -1,0 +1,9 @@
+# mp3-play 1.0.0: made by tools/mkpkg.py from sdk/programs/mp3-play/package
+name    = mp3-play
+version = 1.0.0
+desc    = MP3 player for the shell, Bluetooth speaker or headphones (needs esp32 0.6)
+api     = 17
+boards  = h723
+ram     = 29636
+file    = 01_mp3-play.bin        /bin/mp3-play.bin                65c75ed4 30040
+file    = 02_mp3-play.man        /man/mp3-play.man                da5b66fa 607
