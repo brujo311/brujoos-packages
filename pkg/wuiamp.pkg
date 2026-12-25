@@ -1,0 +1,14 @@
+# wuiamp 1.0.0: made by tools/mkpkg.py from sdk/programs/wuiamp/package
+name    = wuiamp
+version = 1.0.0
+desc    = WuiAmp: MP3 player in wui, Bluetooth speaker or headphones (needs esp32 0.6)
+api     = 17
+boards  = h723
+ram     = 1200
+depends = wui filedlg btman
+dir     = /forms
+dir     = /music
+file    = 01_wuiamp.bin          /bin/wuiamp.bin                  6ae98c33 43096
+file    = 02_wuiamp.man          /man/wuiamp.man                  d6f46690 694
+file    = 03_wuiamp.frm          /forms/wuiamp.frm                4594b716 144
+file    = 04_wuiamp.bmp          /forms/wuiamp.bmp                945e02ed 6966

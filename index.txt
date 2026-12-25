@@ -45,3 +45,4 @@ tropical-island  1.0.0      796737fd 1   h723       jet      a low-poly 3D islan
 utils            1.0.0      48f3f06a 13  f103,f411  -        MINICOM 5: edit nc paint bitmap bt nrf lcdbench in one flash image (utils <tool>)
 wifi             1.0.0      d7e8eaa5 17  h723       wui      Wi-Fi networks in wui: scan, connect, saved networks (needs esp32 0.6)
 wui              1.1.1      7a301f1f 13  any        filedlg  the MINICOM GUI: launcher, forms, form editor, Utilities shortcuts (run wui)
+wuiamp           1.0.0      caa2978e 17  h723       wui,filedlg,btman WuiAmp: MP3 player in wui, Bluetooth speaker or headphones (needs esp32 0.6)
