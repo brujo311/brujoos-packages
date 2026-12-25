@@ -1,0 +1,13 @@
+# btman 1.0.0: made by tools/mkpkg.py from sdk/programs/btman/package
+name    = btman
+version = 1.0.0
+desc    = Bluetooth in wui: pair keyboards, speakers, headphones (needs esp32 0.6)
+api     = 17
+boards  = h723
+ram     = 7360
+depends = wui
+dir     = /forms
+file    = 01_btman.bin           /bin/btman.bin                   9aaba7a9 31756
+file    = 02_btman.man           /man/btman.man                   e23ef8b1 526
+file    = 03_btman.frm           /forms/btman.frm                 44e37d42 1186
+file    = 04_btman.bmp           /forms/btman.bmp                 7352d7fa 6966
