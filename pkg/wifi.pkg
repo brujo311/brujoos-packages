@@ -1,0 +1,13 @@
+# wifi 1.0.0: made by tools/mkpkg.py from sdk/programs/wifi/package
+name    = wifi
+version = 1.0.0
+desc    = Wi-Fi networks in wui: scan, connect, saved networks (needs esp32 0.6)
+api     = 17
+boards  = h723
+ram     = 7416
+depends = wui
+dir     = /forms
+file    = 01_wifi.bin            /bin/wifi.bin                    7c49fe55 30204
+file    = 02_wifi.man            /man/wifi.man                    dd0c62db 489
+file    = 03_wifi.frm            /forms/wifi.frm                  62da5ce0 1168
+file    = 04_wifi.bmp            /forms/wifi.bmp                  bdd99afa 6966

@@ -41,4 +41,5 @@ sky2             1.0.1      1c16ac99 1   h723       plat3d   Sky Islands full sc
 textured-boxes   1.0.0      22fef631 1   h723       jet      spinning crates in 3D, Jet Studio's example for jet (jet textured_boxes)
 tropical-island  1.0.0      796737fd 1   h723       jet      a low-poly 3D island, Jet Studio's example for jet (jet tropical_island)
 utils            1.0.0      48f3f06a 13  f103,f411  -        MINICOM 5: edit nc paint bitmap bt nrf lcdbench in one flash image (utils <tool>)
+wifi             1.0.0      d7e8eaa5 17  h723       wui      Wi-Fi networks in wui: scan, connect, saved networks (needs esp32 0.6)
 wui              1.1.1      7a301f1f 13  any        filedlg  the MINICOM GUI: launcher, forms, form editor, Utilities shortcuts (run wui)
