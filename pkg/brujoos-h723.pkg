@@ -1,10 +1,10 @@
-# brujoos-h723 2.6.0: made by tools/mkpkg.py from tools/packages/brujoos-h723.package
+# brujoos-h723 2.7.0: made by tools/mkpkg.py from tools/packages/brujoos-h723.package
 name    = brujoos-h723
-version = 2.6.0
+version = 2.7.0
 desc    = BrujoOS for the MINICOM 6 (STM32H723VE): installed by update, the MINICOM restarts
 api     = 1
 boards  = h723
-file    = 01_brujoos-h723.bin    /bin/brujoos-h723.bin            0ce1103c 212584
+file    = 01_brujoos-h723.bin    /bin/brujoos-h723.bin            36f230e8 218364
 file    = 02_merge.man           /man/merge.man                   7a49032a 1689
 file    = 03_alias.man           /man/alias.man                   5cad30e6 649
 file    = 04_wish.man            /man/wish.man                    6fe82ead 742
@@ -16,8 +16,10 @@ file    = 09_shot.man            /man/shot.man                    b71f1219 552
 file    = 10_chpwd.man           /man/chpwd.man                   0c467d4e 142
 file    = 11_prog.man            /man/prog.man                    ec98c3ac 655
 file    = 12_sysop.man           /man/sysop.man                   921341f4 222
-file    = 13_bt.man              /man/bt.man                      7a2b3b45 601
-file    = 14_fg.man              /man/fg.man                      1697ccbf 645
-file    = 15_task.man            /man/task.man                    e2d4e342 553
-file    = 16_jet.man             /man/jet.man                     c9ac122d 883
-file    = 17_help.txt            /man/help.txt                    8841a552 3143
+file    = 13_bt.man              /man/bt.man                      45b999a2 642
+file    = 14_btaudio.man         /man/btaudio.man                 fe623a11 697
+file    = 15_net.man             /man/net.man                     6f91bf94 1021
+file    = 16_fg.man              /man/fg.man                      1697ccbf 645
+file    = 17_task.man            /man/task.man                    e2d4e342 553
+file    = 18_jet.man             /man/jet.man                     c9ac122d 883
+file    = 19_help.txt            /man/help.txt                    6f7bb5ce 3164
