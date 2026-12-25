@@ -11,7 +11,7 @@ clk              1.0.0      853d8d89 16  h723       -        the CPU clock multi
 code             1.1.1      268fb9eb 14  any        filedlg  the programmer's editor: colours, checks for C, scripts, .cnf (run code; /conf/code.cnf)
 dragon-vale      1.0.0      52081647 1   h723       jet      fantasy adventure on foot, horse and dragon, for jet 1.3.0 or newer (jet dragon_vale)
 edit             1.1.0      d83ecc28 13  any        -        the text editor, standalone (run edit <file>; settings in /conf/edit.cnf)
-esp32            0.5        30fde508 1   h723       -        MINICOM 6 ESP32 firmware: Bluetooth shell + keyboards, Wi-Fi, fast link (installed by update)
+esp32            0.6        945de332 1   h723       -        MINICOM 6 ESP32 firmware: Bluetooth shell, keyboards + speakers, Wi-Fi, fast link (installed by update)
 filedlg          1.0.0      1c200f7c 14  any        -        Open / Save as / Folder dialog for programs and scripts (run filedlg)
 first-world      1.0.0      07e5ea19 1   h723       jet      a first small 3D world, arrow keys, Jet Studio's example for jet (jet first_world)
 fonts            1.0.0      203ee925 1   any        -        monospaced fonts for wish, code and wui: DejaVu Sans Mono 10-24, bold, Meslo (man fonts)
